@@ -1,0 +1,3 @@
+2026-11-10 12:00:00 ERROR: This is sample log message number 2
+2026-11-10 12:00:00 ERROR: This is sample log message number 3
+2026-11-10 12:00:00 WARNING: This is sample log message number 4
