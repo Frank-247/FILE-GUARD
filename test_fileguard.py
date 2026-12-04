@@ -13,8 +13,7 @@ MAIN_SCRIPT = Path(__file__).with_name("main.py").resolve()
 class TestFileGuardIntegration(unittest.TestCase):
 
     def test_first_run_creates_baseline(self):
-
-        with tempfile.TemporaryDirectory() as temp_dir:
+        with tempfile.TemporaryDirectory()as temp_dir:
 
             test_folder = Path(temp_dir) / "samples_files"
             test_folder.mkdir()
@@ -37,12 +36,13 @@ class TestFileGuardIntegration(unittest.TestCase):
 
             with open(baseline_path, "r") as json_file:
                 baseline = json.load(json_file)
+                
 
             expected_hash = hashlib.sha256(b"hello").hexdigest()
 
             self.assertEqual(
-                baseline["samples_files/test.txt"],
-                expected_hash
+            baseline["samples_files\\test.txt"],
+            expected_hash
             )
 
 
