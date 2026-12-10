@@ -27,6 +27,8 @@ How It Works
 4. On subsequent scans, the application compares current fingerprints against the previous baseline.
 5. Files are classified as added, modified, deleted, or unchanged.
 6. The latest fingerprints replace the previous baseline for future comparisons.
+7. To scan a folder and create or update the baseline, run the following command in your command line:
+python [main.py] <file-path>
 
 Technologies Used
 
@@ -46,9 +48,10 @@ Limitations
 
 FileGuard detects file changes but does not prevent modifications, restore deleted files, or guarantee protection against tampering with its own baseline.
 
-Future Improvements
-
+improvements:
 - Automated unit and integration tests.
 - Improved reporting and logging.
 - Additional configuration options.
-- More robust baseline protection.
+
+Future Improvements:
+ More robust baseline protection.
